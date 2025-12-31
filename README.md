@@ -1,1 +1,0 @@
-# konnekt-hero-component
